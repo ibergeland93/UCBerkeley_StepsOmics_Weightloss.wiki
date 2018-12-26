@@ -1,2 +1,0 @@
-PCA
-KEGG Pathways
