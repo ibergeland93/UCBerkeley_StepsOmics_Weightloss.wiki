@@ -1,0 +1,2 @@
+## Missing Data 
+In the case of missing data, study participants were either dropped from the entire study or data was imputed depending on if there was too much data missing or if step count data was missing.
